@@ -214,7 +214,7 @@ After completing this project, you will be able to:
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/customer-data-cleaning.git
+git clone https://github.com/adi-10-raj/Data_Cleaning-Customer_data-.git
 ```
 
 ### Install Required Library
